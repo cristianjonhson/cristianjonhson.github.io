@@ -1,909 +1,139 @@
-<!DOCTYPE html>
-<html lang="es" ondragstart="return false;" ondrop="return false;">
-
+<!doctype html>
+<html lang="es" data-theme="dark">
 <head>
-  <title>Cristian Jonhson | Ingeniero Semi Senior Java/Spring y .NET</title>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="description"
-    content="Portafolio de Cristian Jonhson, Ingeniero Informático con 6+ años en Java/Spring, .NET, AWS y microservicios para sistemas enterprise en banca y finanzas.">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="author" content="Cristian Jonhson">
-  <meta name="theme-color" content="#0b1f3a">
-  <meta name="google-site-verification" content="oFIYWJonbcZBBjqXY3LaxE6jfq2DiOhM__dUkQTMljo" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cristian Jonhson Álvarez, Full Stack Software Engineer especializado en Java, Spring Boot, .NET, AWS y arquitectura cloud native.">
+  <meta name="author" content="Cristian Jonhson Álvarez">
+  <meta name="theme-color" content="#0b1015">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://cristianjonhson.github.io/">
   <link rel="manifest" href="/manifest.json">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="apple-touch-icon" sizes="180x180" href="/img/seo/icon-180.png">
-  <meta property="og:site_name" content="Cristian Jonhson Portfolio">
-  <meta property="og:locale" content="es_CL">
-  <meta property="og:locale:alternate" content="es_ES">
-  <meta property="og:title" content="Cristian Jonhson | Ingeniero Semi Senior Java/Spring y .NET">
-  <meta property="og:description"
-    content="Ingeniero semi senior en Java/Spring y .NET. Arquitectura, AWS, microservicios y modernización de sistemas enterprise para banca y finanzas.">
+  <link rel="apple-touch-icon" href="/img/seo/icon-180.png">
+  <meta property="og:title" content="Cristian Jonhson | Full Stack Software Engineer">
+  <meta property="og:description" content="Java · Spring Boot · .NET · AWS · Kubernetes. Diseño y modernización de sistemas enterprise.">
   <meta property="og:image" content="https://cristianjonhson.github.io/img/seo/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Foto de perfil de Cristian Jonhson, Ingeniero Senior Java y .NET">
   <meta property="og:url" content="https://cristianjonhson.github.io/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cristian Jonhson | Ingeniero Semi Senior Java/Spring y .NET">
-  <meta name="twitter:description"
-    content="Portafolio profesional con experiencia en Java/Spring, .NET, AWS, microservicios y arquitectura enterprise.">
-  <meta name="twitter:image" content="https://cristianjonhson.github.io/img/seo/og-image.jpg">
-  <meta name="twitter:image:alt" content="Foto de perfil de Cristian Jonhson, Ingeniero Senior Java y .NET">
-  <link rel="alternate" hreflang="es-CL" href="https://cristianjonhson.github.io/">
-  <link rel="alternate" hreflang="x-default" href="https://cristianjonhson.github.io/">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Cristian Jonhson",
-    "url": "https://cristianjonhson.github.io",
-    "image": "https://cristianjonhson.github.io/img/profile/profile.png",
-    "description": "Ingeniero software semi senior con 6+ años de experiencia en arquitectura empresarial, Java/Spring Boot, .NET, AWS, Docker y microservicios.",
-    "inLanguage": "es-CL",
-    "jobTitle": "Ingeniero Software Semi Senior",
-    "email": "cristian.jonhson@gmail.com",
-    "telephone": "+56 9 895 872 46",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Puerto Montt",
-      "addressCountry": "CL"
-    },
-    "sameAs": [
-      "https://github.com/cristianjonhson",
-      "https://www.linkedin.com/in/cristian-jonhson-alvarez/"
-    ],
-    "knowsAbout": [
-      "Java",
-      "Spring Boot",
-      ".NET",
-      "AWS",
-      "Docker",
-      "Kubernetes",
-      "PostgreSQL",
-      "Oracle",
-      "DDD",
-      "Clean Architecture",
-      "Microservices",
-      "REST APIs",
-      "CI/CD"
-    ]
-  }
-  </script>
+  <title>Cristian Jonhson | Full Stack Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href='https://fonts.googleapis.com/css?family=Raleway:500&display=swap' rel='stylesheet' type='text/css'>
-  <link href='https://fonts.googleapis.com/css?family=Muli&display=swap' rel='stylesheet' type='text/css'>
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.1/css/font-awesome.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.1/animate.min.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.97.5/css/materialize.css">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="css/custom.css">
   <script>
     (function () {
       try {
-        var t = localStorage.getItem('theme');
-        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', t);
-      } catch (e) { }
-    })();
+        var saved = localStorage.getItem('theme');
+        var preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = saved || preferred;
+      } catch (error) {}
+    }());
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Cristian Jonhson Álvarez",
+    "jobTitle": "Full Stack Software Engineer",
+    "url": "https://cristianjonhson.github.io",
+    "email": "cristian.jonhson@gmail.com",
+    "image": "https://cristianjonhson.github.io/img/profile/profile.png",
+    "address": {"@type": "PostalAddress", "addressLocality": "Puerto Montt", "addressCountry": "CL"},
+    "sameAs": ["https://github.com/cristianjonhson", "https://www.linkedin.com/in/cristian-jonhson-alvarez/"]
+  }
   </script>
 </head>
-
 <body>
-  <div id="loading">
-    <div id="loading-center">
-      <div id="loading-center-absolute">
-        <div class="display-table-cell">
-          <div class="container">
-            <div class="row">
-              <div class="col-sm-12">
-                <div class="banner-content banner-content-fullwidth">
-                  <ul class="list-inline list-social">
-                    <li>
-                      <a href="mailto:cristian.jonhson@gmail.com" class="social-icon social-icon-facebook">
-                        <i class="fa fa-google"></i>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://github.com/cristianjonhson" class="social-icon social-icon-gplus" target="_blank"
-                        rel="noopener noreferrer">
-                        <i class="fa fa-github"></i>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://www.linkedin.com/in/cristian-jonhson-alvarez/"
-                        class="social-icon social-icon-linkedin" target="_blank" rel="noopener noreferrer">
-                        <i class="fa fa-linkedin"></i>
-                      </a>
-                    </li>
-                  </ul>
-                </div><!--End banner-content -->
-              </div><!--End col-sm-12 -->
-            </div><!--End row -->
-          </div><!--End container -->
-        </div><!--End display-table-cell -->
-      </div><!--End loading-center-absolute -->
-
-      <div class="text-holder text-center">
-        <div class="loading-title-row">
-          <div class="box-holder animated bounceInDown">
-            <span class="load-box"><span class="box-inner"></span></span>
-          </div>
-          <h1 id="hero-headline" class="header-title-text type-animate">Cristian Jonhson Álvarez</h1>
-        </div>
-        <h2 id="hero-role">Ingeniero de Software Semi Senior</h2>
-      </div>
-    </div>
-  </div>
-  <header id="home">
-    <div class="header-background section"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Ir al inicio"><span class="brand-mark">CJ</span><span>CRISTIAN<br><b>JONHSON</b></span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#experience">Experiencia</a>
+      <a href="#stack">Stack</a>
+      <a href="#approach">Enfoque</a>
+      <a href="#education">Formación</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema"><i class="fa fa-sun-o" aria-hidden="true"></i></button>
   </header>
-  <div id="v-card-holder" class="section">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12 col-sm-12 col-xs-12">
-          <div id="v-card" class="card">
-            <div id="profile" class="right">
-              <img alt="profile-image" class="img-responsive" src="img/profile/profile.png">
-              <div class="slant"></div>
-            </div>
-            <div class="card-content">
-              <div class="info-headings">
-                <h2 class="text-uppercase center">Cristian Jonhson</h2>
-                <p id="profile-role" class="text-capitalize left">Ingeniero Semi Senior Java/Spring y .NET
-                  para sistemas enterprise</p>
-              </div>
-              <div class="infos">
-                <ul class="profile-list">
-                  <li class="clearfix">
-                    <span class="title"><i class="material-icons">email</i></span>
-                    <span class="content">cristian.jonhson@gmail.com</span>
-                  </li>
-                  <li class="clearfix">
-                    <span class="title"><i class="material-icons">phone</i></span>
-                    <span class="content">+56 9 895 872 46</span>
-                  </li>
-                  <li class="clearfix">
-                    <span class="title"><i class="material-icons">place</i></span>
-                    <span class="content">Puerto Montt, Chile</span>
-                  </li>
-                </ul>
-              </div>
-              <div class="links">
-                <a href="mailto:cristian.jonhson@gmail.com" id="first_one" class="social btn-floating indigo"><i
-                    class="fa fa-google"></i></a>
-                <a href="https://github.com/cristianjonhson" class="social btn-floating grey darken-3" target="_blank"
-                  rel="noopener noreferrer"><i class="fa fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/cristian-jonhson-alvarez/"
-                  class="social btn-floating blue darken-2" target="_blank" rel="noopener noreferrer"><i
-                    class="fa fa-linkedin"></i></a>
-                <a href="https://wa.me/56989587246" class="social btn-floating green" target="_blank"
-                  rel="noopener noreferrer"><i class="fa fa-whatsapp"></i></a>
-              </div>
-              <div class="hero-cta">
-                <a id="cta-primary" href="mailto:cristian.jonhson@gmail.com" class="btn cta-primary hero-cta-btn">
-                  <i class="fa fa-envelope-o" aria-hidden="true"></i> Contactar
-                </a>
-                <a id="cta-secondary" href="ES - Cristian Jonhson Alvarez v2026.pdf"
-                  class="btn cta-secondary hero-cta-btn" target="_blank" rel="noopener noreferrer">
-                  <i class="fa fa-file-pdf-o" aria-hidden="true"></i> Descargar CV
-                </a>
-              </div>
-            </div>
-          </div>
+
+  <main id="top">
+    <section class="hero page-section" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Disponible para nuevos desafíos · Puerto Montt, Chile</p>
+        <h1 id="hero-title">Construyo sistemas<br><em>que resisten</em><br>el mundo real.</h1>
+        <p class="hero-lead">Full Stack Software Engineer especializado en <strong>Java, Spring Boot y .NET</strong>. Conecto reglas de negocio, arquitectura y operación cloud para que las plataformas enterprise sean escalables, seguras y mantenibles.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" id="cta-primary" href="mailto:cristian.jonhson@gmail.com">Hablemos <span>↗</span></a>
+          <a class="button button-ghost" id="cta-secondary" href="ES - Cristian Jonhson Alvarez v2026.pdf" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> Ver CV</a>
         </div>
+        <div class="hero-links"><a href="https://www.linkedin.com/in/cristian-jonhson-alvarez/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/cristianjonhson" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="tel:+56989587246">+56 9 8958 7246</a></div>
       </div>
-    </div>
-  </div>
-  <div id="about" class="section">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <div id="about-card" class="card">
-            <div class="card-content">
-              <p id="about-summary">
-                Ingeniero de Software Semi Senior con +6 años en sistemas Enterprise (finanzas/banca), construyendo y
-                modernizando soluciones en Java/Spring y .NET. Fuerte en arquitectura (DDD/Clean), microservicios,
-                integraciones REST/SOAP, PostgreSQL/Oracle y operación en AWS + Docker/Kubernetes (EKS) con CI/CD.
-                Experiencia en migraciones (RKE a EKS, .NET 6 a 8) y optimización de procesos/ETL con foco en
-                estabilidad, seguridad y performance.
-              </p>
-            </div>
-          </div>
-        </div>
+      <div class="architecture-visual reveal" aria-label="Diagrama de arquitectura con backend, cloud y datos">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="visual-label label-top">SYSTEMS / 01</div><div class="visual-label label-bottom">JAVA · CLOUD · DATA</div>
+        <div class="arch-line line-a"></div><div class="arch-line line-b"></div><div class="arch-line line-c"></div>
+        <div class="arch-node node-core"><span class="node-icon">⌘</span><small>CORE</small><b>Business<br>Logic</b></div>
+        <div class="arch-node node-java"><span class="node-icon">☕</span><small>BACKEND</small><b>Java /<br>Spring</b></div>
+        <div class="arch-node node-cloud"><span class="node-icon">⌁</span><small>RUNTIME</small><b>AWS /<br>Kubernetes</b></div>
+        <div class="arch-node node-data"><span class="node-icon">◈</span><small>DATA</small><b>Oracle /<br>PostgreSQL</b></div>
+        <div class="arch-chip chip-api">REST · SOAP · JWT</div><div class="arch-chip chip-async">LAMBDA · SQS</div>
       </div>
-    </div>
-  </div>
-  <section id="experience" class="section">
-    <div class="container">
-      <div class="section-title">
-        <h2 class="text-uppercase text-center"><img src="img/icons/layers.png"
-            alt="Icono de experiencia profesional">Experiencia Profesional</h2>
+    </section>
+
+    <section class="metrics-band page-section" aria-label="Resumen profesional">
+      <div class="metric"><strong>09</strong><span>AÑOS EN TI<br><small>desde 2017</small></span></div>
+      <div class="metric"><strong>04</strong><span>DOMINIOS<br><small>finanzas · banca · salud · datos</small></span></div>
+      <div class="metric"><strong>∞</strong><span>MENTORÍA<br><small>compartir conocimiento</small></span></div>
+      <p class="metric-note">“La calidad técnica también<br>es una forma de cuidar el negocio.”</p>
+    </section>
+
+    <section class="section page-section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading reveal"><p class="eyebrow">02 / Trayectoria</p><h2 id="experience-title">Experiencia que<br><em>mueve sistemas.</em></h2><p>Una carrera construida entre productos financieros, integraciones críticas, datos y personas.</p></div>
+      <div class="experience-list">
+        <article class="experience-card featured reveal"><div class="experience-index">01</div><div class="experience-main"><div class="experience-meta"><span>FEB 2024 — SEP 2025</span><span class="tag tag-accent">ARQUITECTURA · CLOUD</span></div><h3>Ingeniero de Proyecto</h3><p class="company">R y C Consultores <b>→</b> Cliente: AFP Cuprum</p><p>Desarrollo y modernización de servicios para procesos previsionales, medios de pago, pensiones y certificados.</p><div class="tag-list"><span>.NET 8</span><span>AWS LAMBDA</span><span>SQS</span><span>EKS</span><span>POSTGRESQL</span></div></div><div class="impact"><b>RKE <i>→</i> EKS</b><span>Migración cloud<br>native</span><b>ORACLE <i>→</i> PG</b><span>Modernización<br>de ETL</span></div></article>
+        <article class="experience-card reveal"><div class="experience-index">02</div><div class="experience-main"><div class="experience-meta"><span>MAY 2023 — ENE 2024</span><span class="tag">FULL STACK</span></div><h3>Desarrollador Full Stack Semi Senior</h3><p class="company">ACTIS <b>→</b> Cliente: Instituto de Seguridad Laboral</p><p>Servicios Java, integración de documentos electrónicos con SUSESO y SPA Angular con autenticación SSO/JWT.</p><div class="tag-list"><span>JAVA 11</span><span>SPRING BOOT</span><span>ANGULAR 16</span><span>KEYCLOAK</span></div></div></article>
+        <article class="experience-card reveal"><div class="experience-index">03</div><div class="experience-main"><div class="experience-meta"><span>ENE 2022 — MAR 2023</span><span class="tag">NTT DATA</span></div><h3>Java · QA · Data Engineering</h3><p class="company">Clientes: Banco Sabadell · EhCOS · Telefónica</p><p>Aplicaciones bancarias Java/Spring, pruebas end-to-end y monitoreo de ingesta Big Data con foco en estabilidad operativa.</p><div class="tag-list"><span>JAVA EE</span><span>ORACLE</span><span>SOAP</span><span>NI-FI</span><span>HADOOP</span></div></div></article>
       </div>
-      <div id="timeline-experience">
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-briefcase" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Ingeniero de Proyecto - R y C Consultores Asociados (<strong>Cliente:</strong>
-                AFP Cuprum)</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Chile</small></p>
-                <p class="timeline-meta"><small>Feb. 2024 - Sept. 2025</small></p>
-              </div>
-              <details class="timeline-detail">
+      <div class="experience-footer"><span>También: Blue Shell · Hospital Puerto Montt · AIEP · Desafío Latam · Skillnest</span><a href="#education">Ver formación <span>↓</span></a></div>
+    </section>
 
-                <summary class="timeline-detail-toggle">Ver detalle</summary>
-
-                <ul>
-                  <li>Implementé mejoras en proyectos alineando reglas de negocio con arquitectura mantenible.</li>
-                  <li>Migré proyectos contenedorizados de RKE a EKS, mejorando escalabilidad e integración con AWS.</li>
-                  <li>Ajusté procesos asíncronos con AWS Lambda y SQS para desacoplar componentes y mejorar resiliencia.
-                  </li>
-                  <li>Migré y optimicé ETL PowerCenter de Oracle a PostgreSQL, reduciendo tiempos y mejorando
-                    trazabilidad.</li>
-                  <li>Optimicé reportes financieros clave (Certificado de Saldo y CES) con validaciones normativas
-                    previsionales.</li>
-                </ul>
-
-              </details>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-users" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Asistente Tutor Bootcamp Full Stack Java - Skillnest</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Mentorías en Bootcamp</small></p>
-                <p class="timeline-meta"><small>May. 2025 - Nov. 2025</small></p>
-              </div>
-              <p>Acompañamiento técnico a estudiantes en contenidos y desafíos Full Stack Java.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-cogs" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Semi Senior Desarrollador Full Stack - ACTIS (<strong>Cliente:</strong> ISL)
-              </h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Instituto de Seguridad Laboral</small></p>
-                <p class="timeline-meta"><small>May. 2023 - Ene. 2024</small></p>
-              </div>
-              <details class="timeline-detail">
-
-                <summary class="timeline-detail-toggle">Ver detalle</summary>
-
-                <ul>
-                  <li>Participé en análisis, diseño e implementación de sistema de gestión de capacitaciones.</li>
-                  <li>Validé con cliente especificaciones y reglas de negocio, asegurando trazabilidad y alineación.
-                  </li>
-                  <li>Propuse mejoras mediante refactoring para sostener estabilidad y mantenibilidad.</li>
-                </ul>
-
-              </details>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-database" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Data Engineer (Big Data Developer) - NTT DATA (<strong>Cliente:</strong>
-                Telefónica)</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Ingeniería de Datos</small></p>
-                <p class="timeline-meta"><small>Ene. 2023 - Mar. 2023</small></p>
-              </div>
-              <details class="timeline-detail">
-
-                <summary class="timeline-detail-toggle">Ver detalle</summary>
-
-                <ul>
-                  <li>Desarrollé y monitoreé data flows de ingesta, transformación y limpieza de datos.</li>
-                  <li>Resolví incidencias en pipelines con Apache NiFi, mejorando estabilidad operativa.</li>
-                  <li>Analicé fuentes y dependencias para integración analítica con foco en observabilidad.</li>
-                </ul>
-
-              </details>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-university" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Docente Universitario - AIEP</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Experiencia Adicional</small></p>
-                <p class="timeline-meta"><small>Jun. 2022 - Dic. 2022</small></p>
-              </div>
-              <p>Impartí cursos de Bases de Datos (Oracle), Metodologías de Desarrollo de Software y Taller de Proyectos
-                de Especialidad.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-bug" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">QA Tester - NTT DATA (<strong>Cliente:</strong> EhCOS, España/Argentina)</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Testing funcional y regresión</small></p>
-                <p class="timeline-meta"><small>Oct. 2022 - Dic. 2022</small></p>
-              </div>
-              <details class="timeline-detail">
-
-                <summary class="timeline-detail-toggle">Ver detalle</summary>
-
-                <ul>
-                  <li>Ejecuté pruebas funcionales y de regresión para validar estabilidad en liberaciones.</li>
-                  <li>Probé flujos end-to-end con casos positivos y negativos.</li>
-                  <li>Diseñé y ejecuté casos de prueba en TestLink con trazabilidad de requisitos e incidencias.</li>
-                  <li>Gestioné defectos en Jira/QMetry en coordinación con desarrollo para corrección y re-prueba.</li>
-                </ul>
-
-              </details>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-users" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Asistente Tutor Bootcamp Full Stack JS - Desafío Latam</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Mentorías en Bootcamp</small></p>
-                <p class="timeline-meta"><small>May. 2022 - Sept. 2022</small></p>
-              </div>
-              <p>Apoyo y guía técnica para resolución de desafíos Full Stack JS.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-code" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Desarrollador Web Full Stack Java - NTT DATA (<strong>Cliente:</strong> Banco
-                Sabadell)</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>España</small></p>
-                <p class="timeline-meta"><small>Ene. 2022 - Oct. 2022</small></p>
-              </div>
-              <details class="timeline-detail">
-
-                <summary class="timeline-detail-toggle">Ver detalle</summary>
-
-                <ul>
-                  <li>Desarrollé y mantuve soluciones de gestión empresarial bancaria en Java/Spring.</li>
-                  <li>Implementé e integré servicios REST y SOAP para procesos críticos.</li>
-                  <li>Trabajé con Oracle SQL en consultas, procedimientos y ajustes de modelo de datos.</li>
-                  <li>Colaboré en despliegues y soporte con JBoss/Jenkins y gestión en Jira/Confluence/Bitbucket.</li>
-                  <li>Apliqué buenas prácticas de JPA/Hibernate y manejo de XML/JSON en integraciones.</li>
-                </ul>
-
-              </details>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-users" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Asistente Tutor Bootcamp Full Stack Java - Desafío Latam</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Mentorías en Bootcamp</small></p>
-                <p class="timeline-meta"><small>Nov. 2021 - Abr. 2022</small></p>
-              </div>
-              <p>Acompañamiento técnico y seguimiento de progreso para estudiantes Full Stack Java.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-hospital-o" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Analista de Requerimientos - Hospital Puerto Montt</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Hospital Puerto Montt Dr. Eduardo Schütz Schroeder</small></p>
-                <p class="timeline-meta"><small>Abr. 2020 - Dic. 2020</small></p>
-              </div>
-              <p>Resolví requerimientos y problemáticas de distintas áreas del recinto hospitalario.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-university" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Docente Carrera Técnica - Universidad Santo Tomás</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Experiencia Adicional</small></p>
-                <p class="timeline-meta"><small>Mar. 2019 - Jul. 2019</small></p>
-              </div>
-              <p>Docencia en asignatura introductoria a la informática para estudiantes de primer año.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-laptop" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Asistente Programador - Blue Shell S.A.</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Experiencia Adicional</small></p>
-                <p class="timeline-meta"><small>May. 2018 - Ago. 2018</small></p>
-              </div>
-              <p>Desarrollé módulos para el Departamento de Mantenimiento, mejorando productividad y análisis de
-                información.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-industry" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Ingeniero en Informática - PYME sector acuícola</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Experiencia Adicional</small></p>
-                <p class="timeline-meta"><small>May. 2017 - Oct. 2017</small></p>
-              </div>
-              <p>Participé en desarrollo y mejoras de software para pequeñas y medianas empresas del sector.</p>
-            </div>
-          </div>
-        </div>
+    <section class="section dark-section page-section" id="stack" aria-labelledby="stack-title">
+      <div class="section-heading reveal"><p class="eyebrow">03 / Caja de herramientas</p><h2 id="stack-title">El stack detrás<br><em>de la solución.</em></h2></div>
+      <div class="stack-grid reveal">
+        <div class="stack-card stack-wide"><span class="stack-number">01</span><h3>Backend & APIs</h3><p>Diseño de servicios, reglas de negocio e integraciones confiables.</p><div class="stack-items"><b>JAVA</b><b>SPRING BOOT</b><b>C# / .NET</b><b>REST</b><b>SOAP</b><b>MICROSERVICES</b></div></div>
+        <div class="stack-card"><span class="stack-number">02</span><h3>Cloud & DevOps</h3><p>Del commit a la operación observable.</p><div class="stack-items"><b>AWS</b><b>DOCKER</b><b>KUBERNETES</b><b>CI/CD</b><b>TERRAFORM</b></div></div>
+        <div class="stack-card"><span class="stack-number">03</span><h3>Datos</h3><p>Persistencia, migraciones y procesos ETL.</p><div class="stack-items"><b>POSTGRESQL</b><b>ORACLE</b><b>SQL SERVER</b><b>MYSQL</b><b>MONGODB</b></div></div>
+        <div class="stack-card"><span class="stack-number">04</span><h3>Frontend & QA</h3><p>Experiencias claras con calidad desde el inicio.</p><div class="stack-items"><b>ANGULAR</b><b>TYPESCRIPT</b><b>RXJS</b><b>JUNIT</b><b>MOCKITO</b><b>POSTMAN</b></div></div>
       </div>
-    </div>
-  </section>
-  <section id="skills" class="section">
-    <div class="container">
-      <div class="section-title">
-        <h2 class="text-uppercase text-center"><img src="img/icons/mixer.png"
-            alt="Icono de habilidades técnicas">Habilidades</h2>
+    </section>
+
+    <section class="section approach-section page-section" id="approach" aria-labelledby="approach-title">
+      <div class="section-heading reveal"><p class="eyebrow">04 / Cómo trabajo</p><h2 id="approach-title">Código con<br><em>contexto.</em></h2><p>La ingeniería no termina cuando compila. Mi foco está en conectar decisiones técnicas con impacto sostenible.</p></div>
+      <div class="approach-grid">
+        <article class="approach-item reveal"><span>01</span><h3>Arquitectura aplicada</h3><p>DDD, Clean Architecture, patrones y separación de responsabilidades para reducir complejidad sin perder velocidad.</p></article>
+        <article class="approach-item reveal"><span>02</span><h3>Calidad operable</h3><p>Testing, code review, seguridad, observabilidad e incidentes tratados como parte del producto.</p></article>
+        <article class="approach-item reveal"><span>03</span><h3>Equipos que crecen</h3><p>Comunicación con negocio, mentoría y transferencia de conocimiento para que las soluciones no dependan de una sola persona.</p></article>
       </div>
-      <div class="row">
-        <div class="col-md-12 col-sm-12 col-xs-12">
-          <div id="skills-card" class="card">
-            <div class="card-content">
-              <div class="row">
-                <div class="col-md-6 col-sm-6 col-xs-12">
-                  <div class="skills-title">
-                    <h3 class="text-center">Competencias Profesionales</h3>
-                  </div>
-                  <ul>
-                    <li><strong>Arquitectura aplicada:</strong> DDD/Clean, diseño de servicios y APIs, refactoring
-                      estratégico,
-                      estándares y gobernanza técnica.</li>
-                    <li><strong>Ejecución:</strong> planificación técnica, estimaciones/hitos, coordinación con negocio,
-                      entrega
-                      incremental en Agile/Scrum.</li>
-                    <li><strong>Calidad y operación:</strong> testing automatizado, code review, gestión de
-                      vulnerabilidades,
-                      observabilidad y manejo de incidentes (post-mortem/mejora continua).</li>
-                    <li><strong>Liderazgo técnico:</strong> mentoría, transferencia de conocimiento, apoyo en toma de
-                      decisiones y
-                      alineamiento técnico del equipo.</li>
-                  </ul>
-                </div>
-                <div class="col-md-6 col-sm-6 col-xs-12">
-                  <div class="skills-title">
-                    <h3 class="text-center">Habilidades Técnicas</h3>
-                  </div>
-                  <ul>
-                    <li><strong>Backend:</strong> Java 11/17 (Spring Boot, Spring MVC, Spring Web Flow, Spring Security,
-                      Spring Data
-                      JPA), .NET Framework y .NET Core (C#), microservicios, Maven.</li>
-                    <li><strong>Frontend:</strong> TypeScript/JavaScript, React, Angular/Angular Material, HTML5, CSS3,
-                      SCSS, diseño
-                      responsivo.</li>
-                    <li><strong>Cloud/DevOps:</strong> AWS (Lambda, EC2, ECS, S3, DynamoDB, SQS, CloudWatch, Cognito),
-                      Docker,
-                      Kubernetes, Jenkins, GitHub Actions, Terraform, CI/CD, Linux, SonarQube.</li>
-                    <li><strong>Base de datos:</strong> PostgreSQL, Oracle (SQL/PL-SQL), MySQL, MongoDB, consultas
-                      complejas (Manquerys),
-                      SP y funciones.</li>
-                    <li><strong>ORM/Persistencia:</strong> JPA/Hibernate, Spring Data JPA (Java), Entity Framework (C#).
-                    </li>
-                    <li><strong>Testing/QA:</strong> JUnit 5, Mockito, NUnit, Postman, TestLink, QMetry for Jira.</li>
-                    <li><strong>Integración:</strong> APIs RESTful, SOAP (Apache CXF), TIBCO (contexto bancario).</li>
-                    <li><strong>Herramientas:</strong> Git (GitHub, GitLab, Bitbucket), Jira, Confluence,
-                      Swagger/OpenAPI.</li>
-                    <li><strong>Metodologías y arquitectura:</strong> Scrum, Clean Architecture, Domain-Driven Design
-                      (DDD), buenas
-                      prácticas de desarrollo y revisión de código.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    </section>
+
+    <section class="section education-section page-section" id="education" aria-labelledby="education-title">
+      <div class="section-heading reveal"><p class="eyebrow">05 / Formación continua</p><h2 id="education-title">Siempre<br><em>aprendiendo.</em></h2></div>
+      <div class="education-list reveal">
+        <div class="education-row"><span>2025 — 2026</span><h3>Diplomado en Arquitectura de Software</h3><p>Universidad Autónoma de Chile</p></div>
+        <div class="education-row featured-education"><span>2023 — 2024</span><h3>Máster en DevOps & Cloud Computing</h3><p>Three Points · UPC</p></div>
+        <div class="education-row"><span>2023 — 2024</span><h3>Diplomado en Estrategia y Planificación de Proyectos Informáticos</h3><p>Universidad de Chile · FEN</p></div>
+        <div class="education-row"><span>2013 — 2016</span><h3>Ingeniería en Informática</h3><p>INACAP</p></div>
       </div>
-  </section>
-  <section id="education" class="section">
-    <div class="container">
-      <div class="section-title">
-        <h2 class="text-uppercase text-center"><img src="img/icons/post-it.png"
-            alt="Icono de estudios académicos">Estudios</h2>
-      </div>
-      <div id="timeline-education">
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-graduation-cap" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Diplomado en Modernización de la Arquitectura de Software</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Lite Thinking University</small></p>
-                <p class="timeline-meta"><small>2024</small></p>
-              </div>
-              <p><strong>Carga académica:</strong> 150 horas.</p>
-            </div>
-          </div>
-        </div>
+    </section>
 
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-university" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Máster en DevOps &amp; Cloud Computing</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Three Points The Digital Business School &amp; Universitat Politècnica
-                    de Catalunya</small></p>
-                <p class="timeline-meta"><small>2023 - 2024</small></p>
-              </div>
-              <p>Programa de posgrado con carga académica de 60 ECTS.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-book" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Diplomado en Estrategia y Planificación de Proyectos Informáticos</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Universidad de Chile, FEN</small></p>
-                <p class="timeline-meta"><small>2023 - 2024</small></p>
-              </div>
-              <p><strong>Carga académica:</strong> 90 horas.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-tasks" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Programa Gestión Ágil de Proyectos</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Universidad Nacional de Córdoba &amp; Mundos E</small></p>
-                <p class="timeline-meta"><small>2023</small></p>
-              </div>
-              <p><strong>Carga académica:</strong> 138 horas.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-lightbulb-o" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Herramientas para la gestión de proyectos aplicando metodologías Ágiles y Lean
-              </h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Teleduc, Pontificia Universidad Católica de Chile</small></p>
-                <p class="timeline-meta"><small>2021</small></p>
-              </div>
-              <p><strong>Carga académica:</strong> 30 horas.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-certificate" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Ingeniería en Informática (Licenciado en Informática)</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>INACAP</small></p>
-                <p class="timeline-meta"><small>Mar. 2013 - Dic. 2016</small></p>
-              </div>
-              <p>Formación profesional universitaria en ingeniería informática.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section id="certifications" class="section">
-    <div class="container">
-      <div class="section-title">
-        <h2 class="text-uppercase text-center"><img src="img/icons/book1.png"
-            alt="Icono de certificaciones y cursos">Certificaciones / Cursos</h2>
-      </div>
-      <div id="timeline-certifications">
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-wrench" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Fundamentos DevOps</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Kibernum</small></p>
-                <p class="timeline-meta"><small>184h - 2024</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-cube" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Microservicios con Contenedores Docker</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Lite Thinking University</small></p>
-                <p class="timeline-meta"><small>16h - 2024</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-shield" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Seguridad en el Desarrollo de Software</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Capacitación USACH</small></p>
-                <p class="timeline-meta"><small>50h - 2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-cloud" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title"><strong>Google Cloud Platform:</strong> Desarrollo y Arquitectura</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Smart Data</small></p>
-                <p class="timeline-meta"><small>40h - 2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-cogs" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">DevOps con AWS</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Smart Data Consulting</small></p>
-                <p class="timeline-meta"><small>40h - 2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-sitemap" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Networking en Cloud</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>USACH, Programa de Ciberseguridad</small></p>
-                <p class="timeline-meta"><small>50h - 2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-cloud-upload" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Fundamentos de Arquitectura Cloud</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>Universidad de Santiago de Chile (USACH)</small></p>
-                <p class="timeline-meta"><small>15h - 2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-amazon" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title"><strong>Introducción a AWS:</strong> Servicios principales</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>LinkedIn Learning</small></p>
-                <p class="timeline-meta"><small>2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-amazon" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">Fundamentos de AWS Cloud Services</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>LinkedIn Learning</small></p>
-                <p class="timeline-meta"><small>2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-block">
-          <div class="timeline-dot">
-            <i class="fa fa-cogs" aria-hidden="true"></i>
-          </div>
-          <div class="card timeline-content">
-            <div class="card-content">
-              <h3 class="timeline-title">DevOps esencial</h3>
-              <div class="timeline-info">
-                <p class="timeline-meta"><small>LinkedIn Learning</small></p>
-                <p class="timeline-meta"><small>2023</small></p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <div id="theme-toggle-wrap">
-    <button id="theme-toggle" type="button" aria-label="Cambiar a modo claro" title="Modo claro"><i class="fa fa-sun-o"
-        aria-hidden="true"></i></button>
-  </div>
-  <div id="scroll-top">
-    <button id="scrollup" type="button" aria-label="Volver al inicio" title="Volver al inicio"><i
-        class="fa fa-angle-up"></i></button>
-  </div>
-  <script src="https://code.jquery.com/jquery-2.1.3.min.js"
-    integrity="sha256-ivk71nXhz9nsyFDoYoGf2sbjrR9ddh+XDkCcfZxjvcM=" crossorigin="anonymous"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.97.5/js/materialize.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/scrollreveal@3.4.0/dist/scrollreveal.min.js"></script>
-  <script>
-    (function () {
-      window.dataLayer = window.dataLayer || [];
-
-      function trackEvent(eventName, params) {
-        var payload = Object.assign({ event: eventName }, params || {});
-        window.dataLayer.push(payload);
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', eventName, params || {});
-        }
-      }
-
-      document.addEventListener('DOMContentLoaded', function () {
-        var ctaPrimary = document.getElementById('cta-primary');
-        if (ctaPrimary) {
-          ctaPrimary.addEventListener('click', function () {
-            trackEvent('cta_primary_click', { cta: ctaPrimary.textContent.trim(), location: 'about' });
-          });
-        }
-
-        var ctaSecondary = document.getElementById('cta-secondary');
-        if (ctaSecondary) {
-          ctaSecondary.addEventListener('click', function () {
-            trackEvent('cta_secondary_click', { cta: ctaSecondary.textContent.trim(), location: 'about' });
-          });
-        }
-
-        var mailLinks = document.querySelectorAll('a[href^="mailto:"]');
-        mailLinks.forEach(function (link) {
-          link.addEventListener('click', function () {
-            trackEvent('mailto_click', { href: link.getAttribute('href') });
-          });
-        });
-
-        var sent50 = false;
-        var sent90 = false;
-        window.addEventListener('scroll', function () {
-          var scrollTop = window.scrollY || document.documentElement.scrollTop;
-          var docHeight = document.documentElement.scrollHeight - window.innerHeight;
-          if (docHeight <= 0) {
-            return;
-          }
-          var progress = (scrollTop / docHeight) * 100;
-
-          if (!sent50 && progress >= 50) {
-            sent50 = true;
-            trackEvent('scroll_depth', { percent: 50 });
-          }
-
-          if (!sent90 && progress >= 90) {
-            sent90 = true;
-            trackEvent('scroll_depth', { percent: 90 });
-          }
-        }, { passive: true });
-      });
-    })();
-  </script>
+    <section class="contact-section page-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-mark" aria-hidden="true">↗</div><p class="eyebrow">06 / Siguiente proyecto</p><h2 id="contact-title">¿Construimos<br><em>algo sólido?</em></h2><a class="contact-email" href="mailto:cristian.jonhson@gmail.com">cristian.jonhson@gmail.com <span>↗</span></a><div class="contact-bottom"><span>Full Stack Software Engineer</span><span>© 2026 Cristian Jonhson Álvarez</span><span>Puerto Montt, Chile</span></div>
+    </section>
+  </main>
+  <button class="scroll-top" id="scrollup" type="button" aria-label="Volver al inicio">↑</button>
   <script src="js/custom.js"></script>
 </body>
-
 </html>
