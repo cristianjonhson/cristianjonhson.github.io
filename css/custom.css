@@ -2544,3 +2544,78 @@ html[data-theme="light"] .portfolio-nav {
     width: 22px;
   }
 }
+
+/* Fluid type scale for comfortable reading across screens */
+body {
+  font-size: clamp(15px, calc(14px + 0.25vw), 18px);
+}
+
+#v-card-holder #v-card .info-headings h2 {
+  font-size: clamp(1.65rem, 1.25rem + 1.15vw, 2.35rem);
+}
+
+#v-card-holder #v-card .info-headings #profile-role {
+  font-size: clamp(0.95rem, 0.82rem + 0.3vw, 1.2rem);
+}
+
+.profile-stack {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 8px !important;
+  line-height: 1.2;
+}
+
+.profile-stack span {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  margin: 0 !important;
+  font-size: clamp(0.61rem, 0.56rem + 0.12vw, 0.72rem);
+}
+
+#about-card #about-summary {
+  font-size: clamp(0.98rem, 0.9rem + 0.25vw, 1.16rem);
+}
+
+.about-heading h3 {
+  font-size: clamp(1.45rem, 1.15rem + 0.75vw, 2rem);
+}
+
+.section .section-title h2 {
+  font-size: clamp(1.05rem, 0.9rem + 0.35vw, 1.35rem);
+}
+
+.timeline-block .timeline-content .timeline-title {
+  font-size: clamp(1.08rem, 0.95rem + 0.42vw, 1.42rem);
+}
+
+.timeline-block .timeline-content .timeline-info .timeline-meta {
+  font-size: clamp(0.72rem, 0.66rem + 0.14vw, 0.84rem);
+}
+
+.timeline-block .card-content p,
+.timeline-block .card-content li {
+  font-size: clamp(0.9rem, 0.83rem + 0.18vw, 1.04rem);
+}
+
+.timeline-tech {
+  font-size: clamp(0.69rem, 0.63rem + 0.14vw, 0.8rem) !important;
+}
+
+#skills .card ul li {
+  font-size: clamp(0.9rem, 0.82rem + 0.2vw, 1.05rem);
+}
+
+@media (max-width: 767px) {
+  .profile-stack {
+    justify-content: center;
+  }
+
+  #v-card-holder #v-card .info-headings #profile-role {
+    line-height: 1.45;
+  }
+
+  .timeline-block .card-content {
+    padding: 22px 18px;
+  }
+}
