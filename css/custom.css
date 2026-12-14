@@ -2148,26 +2148,31 @@ html[data-theme="light"] #skills .card .card-content > .row > [class*="col-"] + 
 
 /* Modern portfolio skin */
 :root {
-  --color-primary: #8ee86b;
-  --color-primary-hover: #b2ff8b;
-  --color-primary-dark: #5fa846;
-  --color-primary-focus: #356a2c;
-  --color-primary-alpha: rgba(142, 232, 107, 0.22);
-  --color-bg-dark: #0d1217;
-  --color-bg-card: #151d24;
-  --color-text-light: #f1f5f2;
-  --color-text-body: #a4afb0;
-  --color-divider: rgba(241, 245, 242, 0.12);
+  --color-primary: #b8ff5f;
+  --color-primary-hover: #d1ff91;
+  --color-primary-dark: #79c83f;
+  --color-primary-focus: #4b8d26;
+  --color-primary-alpha: rgba(184, 255, 95, 0.25);
+  --color-bg-dark: #090e13;
+  --color-bg-card: #17232d;
+  --color-text-light: #f7fbf8;
+  --color-text-body: #c4d0d0;
+  --color-divider: rgba(247, 251, 248, 0.18);
   --font-heading: 'Manrope', sans-serif;
   --font-body: 'Manrope', sans-serif;
 }
 
 html[data-theme="light"] {
-  --color-bg-dark: #f4f7f4;
+  --color-primary: #287d2b;
+  --color-primary-hover: #1e641f;
+  --color-primary-dark: #1d5f20;
+  --color-primary-focus: #164b19;
+  --color-primary-alpha: rgba(40, 125, 43, 0.2);
+  --color-bg-dark: #f4f8f4;
   --color-bg-card: #ffffff;
   --color-text-light: #14201c;
-  --color-text-body: #586562;
-  --color-divider: rgba(20, 32, 28, 0.13);
+  --color-text-body: #40514b;
+  --color-divider: rgba(20, 32, 28, 0.18);
 }
 
 body {
