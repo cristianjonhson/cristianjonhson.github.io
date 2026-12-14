@@ -201,12 +201,25 @@
       </div>
     </div>
   </div>
+  <nav class="portfolio-nav" aria-label="Secciones del portfolio">
+    <div class="container">
+      <a href="#about">Perfil</a>
+      <a href="#experience">Experiencia</a>
+      <a href="#skills">Habilidades</a>
+      <a href="#education">Estudios</a>
+      <a href="#certifications">Cursos</a>
+    </div>
+  </nav>
   <div id="about" class="section">
     <div class="container">
       <div class="row">
         <div class="col-md-12">
           <div id="about-card" class="card">
             <div class="card-content">
+              <div class="about-heading">
+                <span class="section-kicker">Perfil profesional</span>
+                <h3>Experiencia técnica con contexto de negocio.</h3>
+              </div>
               <p id="about-summary">
                  Ingeniero Informático con experiencia profesional desde 2017 en desarrollo de aplicaciones empresariales,
                  servicios backend y sistemas transaccionales para los sectores financiero, bancario y de seguridad social.
@@ -253,6 +266,7 @@
                   <li>Optimicé reportes financieros clave (Certificado de Saldo y CES) con validaciones normativas
                     previsionales.</li>
                 </ul>
+                <p class="timeline-tech"><strong>Stack:</strong> C#/.NET 8 · AWS Lambda · SQS · EKS · PostgreSQL · Docker</p>
 
               </details>
             </div>
@@ -297,6 +311,7 @@
                   <li>Implementé interfaces SPA con Angular 16, TypeScript, RxJS y Angular Material.</li>
                   <li>Participé en autenticación SSO, roles, guardas de rutas y JWT con Keycloak.</li>
                 </ul>
+                <p class="timeline-tech"><strong>Stack:</strong> Java 11 · Spring Boot · Angular 16 · TypeScript · SQL Server · Keycloak</p>
 
               </details>
             </div>
@@ -324,6 +339,7 @@
                   <li>Validé consultas HiveQL, logs YARN e incidencias de pipelines para mejorar la estabilidad operativa.</li>
                   <li>Analicé fuentes y dependencias para integración analítica con foco en observabilidad.</li>
                 </ul>
+                <p class="timeline-tech"><strong>Stack:</strong> Apache NiFi · Oozie · Hadoop · HDFS · HiveQL · YARN</p>
 
               </details>
             </div>
@@ -413,6 +429,7 @@
                   <li>Colaboré en despliegues y soporte con JBoss/Jenkins y gestión en Jira/Confluence/Bitbucket.</li>
                   <li>Apliqué buenas prácticas de JPA/Hibernate y manejo de XML/JSON en integraciones.</li>
                 </ul>
+                <p class="timeline-tech"><strong>Stack:</strong> Java EE · Spring Boot · Oracle · SOAP · JBoss · Jenkins</p>
 
               </details>
             </div>
@@ -547,7 +564,7 @@
                       Docker,
                       Kubernetes, Jenkins, GitHub Actions, Terraform, CI/CD, Linux, SonarQube.</li>
                     <li><strong>Base de datos:</strong> PostgreSQL, Oracle (SQL/PL-SQL), MySQL, MongoDB, consultas
-                      complejas (Manquerys),
+                      complejas, procedimientos almacenados y funciones,
                       SP y funciones.</li>
                     <li><strong>ORM/Persistencia:</strong> JPA/Hibernate, Spring Data JPA (Java), Entity Framework (C#).
                     </li>
