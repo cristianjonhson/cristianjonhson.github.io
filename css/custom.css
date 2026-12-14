@@ -2685,6 +2685,36 @@ body {
   }
 }
 
+.hero-cta .cta-primary,
+.hero-cta .cta-secondary {
+  border: 1px solid transparent;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hero-cta .cta-primary {
+  background: #2563eb;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
+}
+
+.hero-cta .cta-primary:hover,
+.hero-cta .cta-primary:focus {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.hero-cta .cta-secondary {
+  background: #84cc16;
+  color: #14201c;
+  box-shadow: 0 8px 18px rgba(132, 204, 22, 0.2);
+}
+
+.hero-cta .cta-secondary:hover,
+.hero-cta .cta-secondary:focus {
+  background: #a3e635;
+  color: #14201c;
+}
+
 #v-card-holder #v-card .info-headings {
   width: 100% !important;
   max-width: 100% !important;
