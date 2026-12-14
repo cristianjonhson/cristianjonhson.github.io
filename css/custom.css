@@ -2641,3 +2641,28 @@ body {
     padding: 22px 18px;
   }
 }
+
+@media (min-width: 768px) {
+  #v-card-holder #v-card .card-content {
+    position: relative;
+    z-index: 2;
+    width: 62%;
+  }
+
+  #v-card-holder #v-card .info-headings {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+  }
+
+  .profile-stack {
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 767px) {
+  #v-card-holder #v-card .card-content {
+    width: 100%;
+  }
+}
