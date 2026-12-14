@@ -2145,3 +2145,397 @@ html[data-theme="light"] #skills .card .card-content > .row > [class*="col-"] + 
     padding-top: 20px;
   }
 }
+
+/* Modern portfolio skin */
+:root {
+  --color-primary: #8ee86b;
+  --color-primary-hover: #b2ff8b;
+  --color-primary-dark: #5fa846;
+  --color-primary-focus: #356a2c;
+  --color-primary-alpha: rgba(142, 232, 107, 0.22);
+  --color-bg-dark: #0d1217;
+  --color-bg-card: #151d24;
+  --color-text-light: #f1f5f2;
+  --color-text-body: #a4afb0;
+  --color-divider: rgba(241, 245, 242, 0.12);
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+}
+
+html[data-theme="light"] {
+  --color-bg-dark: #f4f7f4;
+  --color-bg-card: #ffffff;
+  --color-text-light: #14201c;
+  --color-text-body: #586562;
+  --color-divider: rgba(20, 32, 28, 0.13);
+}
+
+body {
+  background: var(--color-bg-dark);
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+p,
+a,
+li,
+button {
+  font-family: var(--font-body);
+}
+
+#home .header-background {
+  height: 330px;
+  background-image: linear-gradient(115deg, rgba(13, 18, 23, 0.93), rgba(13, 18, 23, 0.2)), url(../img/backgrounds/background.jpg);
+  background-position: center 42%;
+  filter: saturate(0.7);
+}
+
+html[data-theme="light"] #home .header-background {
+  background-image: linear-gradient(115deg, rgba(244, 247, 244, 0.9), rgba(244, 247, 244, 0.15)), url(../img/backgrounds/background.jpg);
+}
+
+#loading {
+  background: var(--color-bg-dark);
+}
+
+#loading .text-holder .loading-title-row #hero-headline,
+#loading .text-holder h2 {
+  font-family: var(--font-heading);
+}
+
+#v-card-holder {
+  margin-top: -118px;
+}
+
+#v-card-holder #v-card {
+  min-height: 390px;
+  overflow: hidden;
+  border: 1px solid var(--color-divider);
+  border-radius: 20px !important;
+  background: var(--color-bg-card);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+}
+
+#v-card-holder #v-card .card-content {
+  padding: 44px;
+}
+
+#v-card-holder #v-card .info-headings h2 {
+  margin-bottom: 12px;
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+}
+
+#v-card-holder #v-card .info-headings #profile-role {
+  margin: 0 0 18px;
+  color: var(--color-text-body);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.profile-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 510px;
+}
+
+.profile-stack span {
+  padding: 6px 9px;
+  border: 1px solid var(--color-divider);
+  border-radius: 999px;
+  color: var(--color-primary);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+}
+
+#v-card-holder #v-card .infos {
+  margin-top: 54px;
+}
+
+#v-card-holder #v-card #profile {
+  right: 0;
+  overflow: hidden;
+  width: 38%;
+  height: 100%;
+  background: var(--color-bg-card);
+}
+
+#v-card-holder #v-card #profile img {
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.88;
+  filter: saturate(0.8);
+}
+
+#v-card-holder #v-card #profile .slant {
+  border-width: 390px 0 0 100px;
+  border-color: transparent transparent transparent var(--color-bg-card);
+}
+
+.portfolio-nav {
+  margin-bottom: 42px;
+  border-color: var(--color-divider);
+  background: rgba(13, 18, 23, 0.82);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+html[data-theme="light"] .portfolio-nav {
+  background: rgba(244, 247, 244, 0.86);
+}
+
+.portfolio-nav .container {
+  min-height: 54px;
+}
+
+.portfolio-nav a {
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+}
+
+.section {
+  padding-top: 46px;
+  padding-bottom: 64px;
+}
+
+.section .section-title {
+  margin-bottom: 30px;
+}
+
+.section .section-title h2 {
+  color: var(--color-text-light);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.section .section-title img {
+  width: 52px;
+  border-radius: 12px;
+  background: var(--color-bg-card);
+  padding: 10px;
+}
+
+#about-card,
+#skills-card,
+.timeline-block .timeline-content {
+  border: 1px solid var(--color-divider);
+  border-radius: 16px !important;
+  background: var(--color-bg-card);
+}
+
+#about-card .card-content {
+  padding: 36px 42px;
+}
+
+#about-card #about-summary {
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
+.about-heading h3 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+#timeline-experience::before,
+#timeline-education::before {
+  left: 26px;
+  width: 2px;
+  background: var(--color-divider);
+}
+
+#timeline-experience .timeline-block,
+#timeline-education .timeline-block {
+  margin-bottom: 20px;
+}
+
+#timeline-experience .timeline-block .timeline-dot,
+#timeline-education .timeline-block .timeline-dot {
+  top: 18px;
+  right: auto;
+  left: 0;
+  width: 52px;
+  height: 52px;
+  margin: 0;
+  border: 6px solid var(--color-bg-dark);
+  background: var(--color-primary);
+  color: #102014;
+  box-shadow: 0 0 0 1px var(--color-primary-dark);
+}
+
+#timeline-experience .timeline-block .timeline-content,
+#timeline-education .timeline-block .timeline-content {
+  width: calc(100% - 78px);
+  margin-left: 78px;
+  float: none;
+  border-left: 3px solid var(--color-primary);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
+}
+
+#timeline-experience .timeline-block .timeline-content::before,
+#timeline-education .timeline-block .timeline-content::before {
+  top: 40px;
+  right: auto;
+  left: -28px;
+  width: 28px;
+  height: 2px;
+  background: var(--color-primary);
+}
+
+#timeline-experience .timeline-block:nth-child(even) .timeline-content,
+#timeline-education .timeline-block:nth-child(even) .timeline-content {
+  float: none;
+}
+
+#timeline-experience .timeline-block:nth-child(even) .timeline-content::before,
+#timeline-education .timeline-block:nth-child(even) .timeline-content::before {
+  right: auto;
+  left: -28px;
+}
+
+.timeline-block .timeline-content .timeline-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.timeline-tech {
+  color: var(--color-text-body) !important;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem !important;
+}
+
+#skills-card {
+  overflow: hidden;
+  border-top: 3px solid var(--color-primary) !important;
+}
+
+#skills .card .card-content {
+  padding: 34px 40px;
+}
+
+#skills .card ul li {
+  color: var(--color-text-body);
+  font-size: 0.9rem;
+}
+
+#skills .card ul li strong {
+  color: var(--color-text-light);
+}
+
+#timeline-certifications::before {
+  left: 25px;
+  width: 2px;
+  background: var(--color-divider);
+}
+
+#timeline-certifications .timeline-block .timeline-dot {
+  border: 6px solid var(--color-bg-dark);
+  background: var(--color-primary);
+  color: #102014;
+}
+
+#timeline-certifications .timeline-block .timeline-content {
+  border-left: 3px solid var(--color-primary);
+  border-radius: 14px !important;
+}
+
+#theme-toggle,
+#scrollup {
+  border-radius: 12px;
+}
+
+@media (min-width: 768px) {
+  #timeline-experience .timeline-block .timeline-content,
+  #timeline-education .timeline-block .timeline-content {
+    min-height: 155px;
+  }
+}
+
+@media (max-width: 767px) {
+  #v-card-holder {
+    margin-top: -70px;
+  }
+
+  #v-card-holder #v-card {
+    overflow: visible;
+  }
+
+  #v-card-holder #v-card .card-content {
+    padding: 22px 18px 28px;
+  }
+
+  #v-card-holder #v-card #profile {
+    width: 150px;
+    height: 150px;
+    border: 6px solid var(--color-bg-card);
+    border-radius: 50%;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+  }
+
+  #v-card-holder #v-card #profile img {
+    min-height: 0;
+    border-radius: 50%;
+  }
+
+  #v-card-holder #v-card .info-headings {
+    margin-top: 66px;
+  }
+
+  #v-card-holder #v-card .info-headings h2 {
+    font-size: 1.55rem;
+  }
+
+  #v-card-holder #v-card .infos {
+    margin-top: 32px;
+  }
+
+  .portfolio-nav {
+    margin-bottom: 25px;
+  }
+
+  #about-card .card-content,
+  #skills .card .card-content {
+    padding: 25px 20px;
+  }
+
+  #timeline-experience::before,
+  #timeline-education::before,
+  #timeline-certifications::before {
+    left: 20px;
+  }
+
+  #timeline-experience .timeline-block .timeline-dot,
+  #timeline-education .timeline-block .timeline-dot,
+  #timeline-certifications .timeline-block .timeline-dot {
+    left: -5px;
+    width: 50px;
+    height: 50px;
+  }
+
+  #timeline-experience .timeline-block .timeline-content,
+  #timeline-education .timeline-block .timeline-content,
+  #timeline-certifications .timeline-block .timeline-content {
+    width: calc(100% - 62px) !important;
+    margin-left: 62px !important;
+  }
+
+  #timeline-experience .timeline-block .timeline-content::before,
+  #timeline-education .timeline-block .timeline-content::before,
+  #timeline-certifications .timeline-block .timeline-content::before {
+    left: -22px !important;
+    width: 22px;
+  }
+}
