@@ -1,12 +1,12 @@
 {
-  "name": "Cristian Jonhson Portfolio",
-  "short_name": "CJonhson",
+  "name": "Cristian Jonhson | Full Stack Software Engineer",
+  "short_name": "Cristian Jonhson",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#0b1f3a",
-  "description": "Portafolio profesional de Cristian Jonhson, Ingeniero Informatico Senior.",
+  "background_color": "#0b1015",
+  "theme_color": "#0b1015",
+  "description": "Portfolio profesional de Cristian Jonhson, Full Stack Software Engineer especializado en Java, Spring Boot, .NET y cloud.",
   "icons": [
     {
       "src": "/img/seo/icon-192.png",
