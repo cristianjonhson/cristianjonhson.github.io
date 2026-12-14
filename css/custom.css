@@ -1913,3 +1913,235 @@ hr {
 .single-footer {
   margin: 0;
 }
+
+/* Portfolio presentation layer */
+.portfolio-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin: 0 auto 22px;
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
+  background: color-mix(in srgb, var(--color-bg-dark) 94%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+.portfolio-nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
+  min-height: 48px;
+}
+
+.portfolio-nav a {
+  position: relative;
+  color: var(--color-text-body);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.portfolio-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: -16px;
+  left: 0;
+  height: 2px;
+  background: var(--color-primary);
+  content: '';
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+
+.portfolio-nav a:hover,
+.portfolio-nav a:focus-visible {
+  color: var(--color-primary);
+}
+
+.portfolio-nav a:hover::after,
+.portfolio-nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+#about-card .card-content {
+  display: grid;
+  grid-template-columns: minmax(200px, 0.55fr) minmax(0, 1.45fr);
+  align-items: start;
+  gap: 38px;
+  padding: 38px 42px;
+}
+
+.about-heading {
+  border-right: 1px solid var(--color-divider);
+  padding-right: 30px;
+}
+
+.section-kicker {
+  display: block;
+  margin-bottom: 13px;
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.about-heading h3 {
+  margin: 0;
+  color: var(--color-text-light);
+  font-size: 1.55rem;
+  line-height: 1.2;
+}
+
+#about-card #about-summary {
+  max-width: 760px;
+  color: var(--color-text-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.section .section-title {
+  position: relative;
+  padding-bottom: 14px;
+}
+
+.section .section-title::after {
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 0 auto;
+  background: var(--color-primary);
+  content: '';
+}
+
+.section .section-title h2 {
+  letter-spacing: 0.04em;
+}
+
+.timeline-block .timeline-content {
+  border-left-width: 4px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timeline-block .timeline-content:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+  transform: translateY(-3px);
+}
+
+.timeline-block .timeline-content .timeline-title {
+  color: var(--color-text-light);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.timeline-block .timeline-content .timeline-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 10px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.timeline-block .timeline-content .timeline-info .timeline-meta {
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.timeline-tech {
+  margin-top: 18px !important;
+  padding-top: 11px;
+  border-top: 1px dashed var(--color-divider);
+  color: var(--color-text-body) !important;
+  font-family: var(--font-body);
+  font-size: 0.76rem !important;
+  letter-spacing: 0.01em;
+}
+
+.timeline-tech strong {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+#skills .card {
+  border-top: 4px solid var(--color-primary);
+}
+
+#skills .card .skills-title h3 {
+  font-size: 1.15rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+#skills .card .card-content > .row > [class*="col-"] + [class*="col-"] {
+  border-left: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+html[data-theme="light"] #skills .card .card-content > .row > [class*="col-"] + [class*="col-"] {
+  border-left-color: rgba(0, 0, 0, 0.18);
+}
+
+#skills .card ul li {
+  line-height: 1.7;
+}
+
+#timeline-education .timeline-content,
+#timeline-certifications .timeline-content {
+  box-shadow: none;
+}
+
+#timeline-education .timeline-content:hover,
+#timeline-certifications .timeline-content:hover {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 767px) {
+  .portfolio-nav {
+    overflow-x: auto;
+  }
+
+  .portfolio-nav .container {
+    justify-content: flex-start;
+    min-width: max-content;
+    gap: 24px;
+    padding: 0 20px;
+  }
+
+  .portfolio-nav a::after {
+    bottom: -15px;
+  }
+
+  #about-card .card-content {
+    display: block;
+    padding: 28px 20px;
+  }
+
+  .about-heading {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-divider);
+    margin-bottom: 22px;
+    padding: 0 0 20px;
+  }
+
+  #about-card #about-summary {
+    font-size: 0.94rem;
+    line-height: 1.7;
+  }
+
+  #skills .card .card-content > .row > [class*="col-"] + [class*="col-"] {
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+    border-left: 0;
+    margin-top: 25px;
+    padding-top: 20px;
+  }
+}
