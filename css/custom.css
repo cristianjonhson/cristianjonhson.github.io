@@ -2666,3 +2666,34 @@ body {
     width: 100%;
   }
 }
+
+@media (min-width: 768px) {
+  #v-card-holder #v-card #profile {
+    border-left: 1px solid var(--color-divider);
+  }
+
+  #v-card-holder #v-card #profile .slant {
+    display: none;
+  }
+
+  .profile-stack {
+    overflow: visible;
+  }
+
+  .profile-stack span {
+    flex: 0 0 auto;
+  }
+}
+
+#v-card-holder #v-card .info-headings {
+  width: 100% !important;
+  max-width: 100% !important;
+  float: none !important;
+}
+
+.profile-stack {
+  width: 100% !important;
+  min-width: 0;
+  margin-left: 0 !important;
+  transform: none !important;
+}
