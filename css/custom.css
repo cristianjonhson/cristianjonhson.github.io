@@ -2083,11 +2083,11 @@ hr {
   text-transform: uppercase;
 }
 
-#skills .card .card-content > .row > [class*="col-"] + [class*="col-"] {
+#skills .card .card-content>.row>[class*="col-"]+[class*="col-"] {
   border-left: 1px solid rgba(255, 255, 255, 0.35);
 }
 
-html[data-theme="light"] #skills .card .card-content > .row > [class*="col-"] + [class*="col-"] {
+html[data-theme="light"] #skills .card .card-content>.row>[class*="col-"]+[class*="col-"] {
   border-left-color: rgba(0, 0, 0, 0.18);
 }
 
@@ -2138,7 +2138,7 @@ html[data-theme="light"] #skills .card .card-content > .row > [class*="col-"] + 
     line-height: 1.7;
   }
 
-  #skills .card .card-content > .row > [class*="col-"] + [class*="col-"] {
+  #skills .card .card-content>.row>[class*="col-"]+[class*="col-"] {
     border-top: 1px solid rgba(255, 255, 255, 0.35);
     border-left: 0;
     margin-top: 25px;
@@ -2220,7 +2220,18 @@ html[data-theme="light"] #home .header-background {
 }
 
 #v-card-holder {
-  margin-top: 28px;
+  margin-top: 0;
+  padding-top: 56px;
+  padding-bottom: 74px;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(59, 130, 246, 0.22), transparent 34%),
+    linear-gradient(135deg, #0b1224 0%, #111c38 52%, #172554 100%);
+}
+
+html[data-theme="light"] #v-card-holder {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(59, 130, 246, 0.18), transparent 34%),
+    linear-gradient(135deg, #dbeafe 0%, #eff6ff 52%, #e0f2fe 100%);
 }
 
 #v-card-holder #v-card {
@@ -2467,6 +2478,7 @@ html[data-theme="light"] .portfolio-nav {
 }
 
 @media (min-width: 768px) {
+
   #timeline-experience .timeline-block .timeline-content,
   #timeline-education .timeline-block .timeline-content {
     min-height: 155px;
@@ -2475,11 +2487,13 @@ html[data-theme="light"] .portfolio-nav {
 
 @media (max-width: 767px) {
   #v-card-holder {
-    margin-top: -70px;
+    margin-top: 0;
+    padding-top: 34px;
+    padding-bottom: 48px;
   }
 
   #v-card-holder #v-card {
-    overflow: visible;
+    overflow: visible !important;
   }
 
   #v-card-holder #v-card .card-content {
@@ -2487,20 +2501,40 @@ html[data-theme="light"] .portfolio-nav {
   }
 
   #v-card-holder #v-card #profile {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    float: none !important;
     width: 150px;
     height: 150px;
+    margin: 24px auto 18px !important;
     border: 6px solid var(--color-bg-card);
     border-radius: 50%;
+    box-sizing: border-box;
+    overflow: hidden;
+    clip-path: circle(50% at 50% 50%);
+    transform: none;
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
   }
 
   #v-card-holder #v-card #profile img {
+    display: block;
+    width: 100%;
+    height: 100%;
     min-height: 0;
     border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  #v-card-holder #v-card #profile .slant {
+    display: none !important;
   }
 
   #v-card-holder #v-card .info-headings {
-    margin-top: 66px;
+    margin-top: 0;
   }
 
   #v-card-holder #v-card .info-headings h2 {
@@ -2778,4 +2812,10 @@ body {
   min-width: 0;
   margin-left: 0 !important;
   transform: none !important;
+}
+
+@media (max-width: 767px) {
+  #v-card-holder #v-card #profile .slant {
+    display: none !important;
+  }
 }
