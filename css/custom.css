@@ -2198,17 +2198,16 @@ button {
 }
 
 #home .header-background {
-  height: 220px;
-  background: #0f172a;
-  background-image: none;
-  background-position: initial;
+  height: 0 !important;
+  padding: 0 !important;
+  background: none !important;
   filter: none;
 }
 
 html[data-theme="light"] #home .header-background {
-  height: 220px;
-  background: #0f172a;
-  background-image: none;
+  height: 0 !important;
+  padding: 0 !important;
+  background: none !important;
 }
 
 #loading {
@@ -2221,7 +2220,7 @@ html[data-theme="light"] #home .header-background {
 }
 
 #v-card-holder {
-  margin-top: -118px;
+  margin-top: 28px;
 }
 
 #v-card-holder #v-card {
@@ -2666,7 +2665,7 @@ body {
 
 @media (max-width: 767px) {
   #home .header-background {
-    height: 180px;
+    height: 0 !important;
   }
 
   #v-card-holder #v-card .card-content {
