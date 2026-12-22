@@ -2199,13 +2199,13 @@ button {
 
 #home .header-background {
   height: 330px;
-  background-image: linear-gradient(115deg, rgba(13, 18, 23, 0.93), rgba(13, 18, 23, 0.2)), url(../img/backgrounds/background.jpg);
-  background-position: center 42%;
-  filter: saturate(0.7);
+  background-image: radial-gradient(circle at 78% 20%, rgba(59, 130, 246, 0.28), transparent 30%), linear-gradient(135deg, #172554 0%, #0f172a 62%, #1e3a8a 100%);
+  background-position: center;
+  filter: none;
 }
 
 html[data-theme="light"] #home .header-background {
-  background-image: linear-gradient(115deg, rgba(244, 247, 244, 0.9), rgba(244, 247, 244, 0.15)), url(../img/backgrounds/background.jpg);
+  background-image: radial-gradient(circle at 78% 20%, rgba(29, 78, 216, 0.18), transparent 30%), linear-gradient(135deg, #dbeafe 0%, #eff6ff 62%, #bfdbfe 100%);
 }
 
 #loading {
