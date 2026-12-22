@@ -2742,7 +2742,13 @@ body {
 
 #v-card-holder #v-card #profile .slant {
   display: block;
-  border-color: transparent transparent transparent #172554;
+  top: 0;
+  left: 0;
+  width: 100px;
+  height: 100%;
+  border: 0;
+  background: #172554;
+  clip-path: polygon(0 0, 0 100%, 100% 100%);
 }
 
 #v-card-holder #v-card .profile-stack span {
