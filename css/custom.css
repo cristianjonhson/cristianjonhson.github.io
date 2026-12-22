@@ -2743,8 +2743,8 @@ body {
 #v-card-holder #v-card #profile .slant {
   display: block;
   top: 0;
-  left: 0;
-  width: 100px;
+  left: -1px;
+  width: 101px;
   height: 100%;
   border: 0;
   background: #172554;
