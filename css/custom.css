@@ -2720,6 +2720,41 @@ body {
   color: #14201c !important;
 }
 
+/* Restore the original split-card appearance without changing its content. */
+#v-card-holder #v-card {
+  background: #172554 !important;
+}
+
+#v-card-holder #v-card .card-content {
+  color: #f8fafc;
+}
+
+#v-card-holder #v-card .info-headings h2,
+#v-card-holder #v-card .info-headings #profile-role,
+#v-card-holder #v-card .infos .profile-list .content,
+#v-card-holder #v-card .infos .profile-list .title {
+  color: #f8fafc;
+}
+
+#v-card-holder #v-card #profile {
+  border-left: 0;
+}
+
+#v-card-holder #v-card #profile .slant {
+  display: block;
+  border-color: transparent transparent transparent #172554;
+}
+
+#v-card-holder #v-card .profile-stack span {
+  border-color: rgba(147, 197, 253, 0.38);
+  color: #93c5fd;
+}
+
+#v-card-holder #v-card .profile-stack span:nth-child(4) {
+  border-color: #84cc16;
+  color: #a3e635;
+}
+
 #v-card-holder #v-card .info-headings {
   width: 100% !important;
   max-width: 100% !important;
